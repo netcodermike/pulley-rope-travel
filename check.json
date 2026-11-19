@@ -1,0 +1,11 @@
+{
+  "command": [
+    "dotnet",
+    "bin/Debug/net8.0/App.dll"
+  ],
+  "expected": {
+    "pullNewtons": 250,
+    "ropeTravelMeters": 8,
+    "inputJoules": 2000
+  }
+}
